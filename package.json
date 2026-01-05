@@ -1,0 +1,29 @@
+{
+    "name": "virtual-mall-pakistan",
+    "version": "1.0.0",
+    "description": "Virtual Mall API for apparel aggregation in Pakistan",
+    "main": "index.js",
+    "scripts": {
+      "start": "node index.js",
+      "dev": "nodemon index.js"
+    },
+    "keywords": ["mall", "ecommerce", "apparel", "pakistan"],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+      "express": "^4.18.2",
+      "mongoose": "^7.5.0",
+      "cors": "^2.8.5",
+      "dotenv": "^16.3.1",
+      "axios": "^1.5.0",
+      "cheerio": "^1.0.0-rc.12",
+      "express-validator": "^7.0.1",
+      "express-rate-limit": "^6.10.0",
+      "helmet": "^7.0.0",
+      "compression": "^1.7.4",
+      "node-cron": "^3.0.2"
+    },
+    "devDependencies": {
+      "nodemon": "^3.0.1"
+    }
+  }
